@@ -1,0 +1,23 @@
+{
+  "signing_kid": "acp-compute-worker-demo",
+  "signing_public_key_hex": "a62f6d122462d23ec05e662151546deae7c0b596f775d62d81ff33afee9514ca",
+  "signing_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEApi9tEiRi0j7AXmYhUVRt6ufAtZb3ddYtgf8zr+6VFMo=\n-----END PUBLIC KEY-----\n",
+  "signing_signature_suite": "ed25519",
+  "tee_provider": "gcp-tdx",
+  "tee_measurement_hex": "8efa1b09e25b1e678f26880d6238fe189397d190f5daa3ee4b237ff22293111044b3b19f9ad15f679ebfe8a057979317",
+  "sealer": "tpm2",
+  "fips140": {
+    "enabled": false,
+    "enforced": false,
+    "version": "latest"
+  },
+  "tdx": {
+    "mrtd_hex": "f21e6b48743fe14c2d090078ca1197f09ae4c99438677f2c79901ef80e2aeefe2f9a7eb6e3eb3b5047c4f1511731e5d3",
+    "rtmr_hex": [
+      "50afbe3df1fc6901ca085cfb67a9487bd332af76e95a007002deeec7299dea1c69d80a56428c6a187320b2c717d0ae87",
+      "8cc6f613a1d5fb706a627111dc39aa8318a28750f0e5d651b1871f897b364f4cd0bb13ddf0234401c615115dfc3315ea",
+      "cf0bed675292495c82ac836afb69bb569a6cf1c20c08dd28b93ab789b754c927dcc7afe2638f8ae34a3378a4030fccca",
+      "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    ]
+  }
+}
