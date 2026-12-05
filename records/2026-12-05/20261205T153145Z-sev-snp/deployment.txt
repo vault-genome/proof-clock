@@ -1,0 +1,8 @@
+project=rats-probe
+instance=clock-20261205153134
+zone=us-central1-c
+machine=n2d-standard-4
+platform=sev-snp
+release=v0.15.0
+sealer=auto
+started=20261205T153145Z
