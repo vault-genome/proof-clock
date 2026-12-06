@@ -1,0 +1,43 @@
+{
+  "authority_kid": "sagvd-authority-demo",
+  "authority_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAqWsnGflXEc4yxhmq2dO1nJtjKu23DyrsxUHnMNB01ic=\n-----END PUBLIC KEY-----\n",
+  "authority_signature_suite": "ed25519",
+  "tee_provider": "gcp-tdx",
+  "tee_measurement_hex": "f077e1a3996dc95f791ad539a8144d0a43e68f18ad1b3f417dc88c9ec2c8b093dc90f83250ebc59ff87a917076be1472",
+  "sealer": "tpm2",
+  "tdx": {
+    "mrtd_hex": "f21e6b48743fe14c2d090078ca1197f09ae4c99438677f2c79901ef80e2aeefe2f9a7eb6e3eb3b5047c4f1511731e5d3",
+    "rtmr_hex": [
+      "747b0d24a330d88b60aea98ad7f2d48b660651679cccd551099fd72c1a45d5d4195e00ddc93d6f8d5630655bb7dd506b",
+      "a8c25b3e49707350ac9fed0c9a934d532c6f9583e2940f24edf25454c60fe586e5228845a25dd448ce3389cedd6b3965",
+      "ed1236174cd0a98ae21f4232467fb950b06433e06aadefbd594a979819ce89682448b59ecf3f35785dabb34bfba51fca",
+      "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    ]
+  },
+  "audit_kid": "sagvd-audit-demo",
+  "audit_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEARTuXFFemb+YgXc/BlRfbMsCtXxtqudqWvtzgmn/nSjg=\n-----END PUBLIC KEY-----\n",
+  "audit_signature_suite": "ed25519",
+  "policy_version": "gate-policy/v1;atol=0.01;rtol=0.001;outliers=0",
+  "policy_profiles": [
+    "gate"
+  ],
+  "crypto_profile": "general",
+  "kem_suites": [
+    "hpke-x25519-v2",
+    "hpke-p384-v2",
+    "hpke-mlkem768-v2",
+    "hpke-mlkem1024-p384-v2",
+    "hpke-xwing-v2"
+  ],
+  "signature_suite": "ed25519",
+  "signature_suites": [
+    "ed25519",
+    "ecdsa-p384-sha384",
+    "ml-dsa-87"
+  ],
+  "fips140": {
+    "enabled": false,
+    "enforced": false,
+    "version": "latest"
+  }
+}
