@@ -1,0 +1,14 @@
+total 0
+drwxr-xr-x 2 root root 0 Dec 22 13:54 .
+drwxr-xr-x 3 root root 0 Dec 22 13:54 ..
+ls: cannot access '/dev/tdx_guest': No such file or directory
+crw------- 1 root root  10,   260 Dec 22 13:54 /dev/sev-guest
+crw------- 1 root root 252, 65536 Dec 22 13:54 /dev/tpmrm0
+model name	: AMD EPYC 7B13
+[    4.126864] Memory Encryption Features active: AMD SEV SEV-ES SEV-SNP
+[    4.127684] SEV: Status: SEV SEV-ES SEV-SNP 
+[    4.349697] SEV: APIC: wakeup_secondary_cpu() replaced with wakeup_cpu_via_vmgexit()
+[    4.999969] SEV: Using SNP CPUID table, 57 entries present.
+[    5.000685] SEV: SNP running at VMPL0.
+[    5.229475] SEV: SNP guest platform devices initialized.
+[    5.479312] sev-guest sev-guest: Initialized SEV guest driver (using VMPCK0 communication key)

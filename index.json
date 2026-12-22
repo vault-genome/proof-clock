@@ -1,6 +1,37 @@
 [
   {
     "date": "2026-12-22",
+    "stamp": "20261222T135343Z",
+    "platform": "sev-snp",
+    "status": "proven",
+    "reason": "",
+    "release": "v0.15.0",
+    "zone": "us-central1-c",
+    "machine": "n2d-standard-4",
+    "chip": "AMD Milan",
+    "firmware": "1.58.3",
+    "chip_id": "c07219d8fbff889730de02576ac453375174dcf07502c77be85e37f706fd5b55bae9bd00440ab24b23249f0e9937a5c35fb40c43eeeb513aa390e02efa54f8d3",
+    "tcb": {
+      "bootloader": 4,
+      "microcode": 225,
+      "snp": 31,
+      "tee": 0
+    },
+    "fmspc": null,
+    "mrtd": null,
+    "settled_boot": false,
+    "sealer": "sev-snp-derived-key",
+    "measurement": "513edd0308ca03ebda65a3647a2e17443c80a1b9b63c21c0fca65b33eb1a0a59be715afba7f3320252ae5260d0a1fe23",
+    "gate": "EXACT",
+    "fixtures": 6,
+    "n_exact": 6,
+    "button_to_record_s": 216.0,
+    "proven_at": "2026-12-22T13:57:18Z",
+    "run_url": "https://github.com/vault-genome/proof-clock/actions/runs/51074773205",
+    "path": "records/2026-12-22/20261222T135343Z-sev-snp"
+  },
+  {
+    "date": "2026-12-22",
     "stamp": "20261222T002836Z",
     "platform": "tdx",
     "status": "proven",
