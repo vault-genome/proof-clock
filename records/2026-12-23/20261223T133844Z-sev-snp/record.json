@@ -1,0 +1,168 @@
+{
+  "schema": "vault-genome/proof-clock-record/v1",
+  "date": "2026-12-23",
+  "stamp": "20261223T133844Z",
+  "platform": "sev-snp",
+  "status": "proven",
+  "reason": "",
+  "proven_at": "2026-12-23T13:42:21Z",
+  "release": {
+    "tag": "v0.15.0",
+    "commit": "ec7093649209e4fec3f7f6d5a1ffce163ea03664",
+    "checksums_list_sha256": "e90c185686a38e61061112f5e72af19a2f3eeaa4c5cea67430704168d3dc26fd",
+    "cosign": "Verified OK",
+    "checksums_ok": 5,
+    "slsa_passed": 5,
+    "tag_signature": "Good \"git\" signature for 164888036+Nikolaichuk7@users.noreply.github.com with ED25519 key SHA256:8semTUTf1WWEk/WrIjvAA09PltKOJpiH5hjo1Gmb670",
+    "guest_checksums_ok": "5"
+  },
+  "cloud": {
+    "provider": "gcp",
+    "zone": "us-central1-c",
+    "region": "us-central1",
+    "machine": "n2d-standard-4",
+    "instance": "clock-20261223133832"
+  },
+  "chip": {
+    "vendor": "AMD",
+    "product": "Milan",
+    "variant": "Milan",
+    "cpuid": {
+      "family": 25,
+      "model": 1,
+      "stepping": 1
+    },
+    "chip_id_hex": "1d1f823a4c3294e2b92fc45b5368a08a4d70c19141e62e75215290e208db57177376d25bf0cd73a611cafdbbedb84b2ab9bc4a1fd545e177bd3981f2be17e40b",
+    "tcb_reported": {
+      "bootloader": 4,
+      "microcode": 225,
+      "snp": 31,
+      "tee": 0
+    },
+    "tcb_committed": {
+      "bootloader": 4,
+      "microcode": 225,
+      "snp": 31,
+      "tee": 0
+    },
+    "firmware": "1.58.3",
+    "alias_check_complete": true,
+    "mitigation_vector_hex": "0xfeb",
+    "guest_policy_hex": "0x30000",
+    "platform_info_hex": "0x25",
+    "floor": {
+      "microcode": 222,
+      "snp": 27
+    },
+    "floor_source": "AMD bulletins read 2026-10-22 for Milan: AMD-SB-3020 (SNP 0x1B, mitigation vector bit 1; rev. 2026-02-23), AMD-SB-3027 (microcode 0xDE; rev. 2026-02-27), AMD-SB-3015 (ALIAS_CHECK_COMPLETE)"
+  },
+  "measurement": "513edd0308ca03ebda65a3647a2e17443c80a1b9b63c21c0fca65b33eb1a0a59be715afba7f3320252ae5260d0a1fe23",
+  "measurements_equal": true,
+  "sealer": {
+    "vault": "sev-snp-derived-key",
+    "worker": "sev-snp-derived-key",
+    "requested": "auto"
+  },
+  "sealed_files": {
+    "acp-compute": 3,
+    "sagvd": 5
+  },
+  "settled_boot": false,
+  "gate": {
+    "level": "EXACT",
+    "door": "pinned replay",
+    "rung": 0,
+    "kind": "pinned-replay",
+    "fixtures": 6,
+    "n_exact": 6,
+    "n_equivalent": 0,
+    "n_mismatch": 0,
+    "max_abs_err": 0,
+    "fixtures_hash": "7cb8a5b031a7a6d4a776778f26f8e17b5535607d52d3133f875faf304f50b5ab",
+    "genome_id": "genome-9e7b0a7ad7d0-g0-c1ef3f4c6085",
+    "signer_key_id": "sagvd-authority-demo",
+    "signer_pub": "yL4O1uCLGSQmfZZKJ3/X1OMwemT43OfisIp+V8xseKU=",
+    "signature": "HyxxqddPkEJdlG0vKgkoJ0181J5duEJBtqcQyixN8esvX40E/VrFzlQfa+s4knCeROPo12f0AYWyLw0Tb/DKCg==",
+    "job_id": "42ed2783f8c838735f2e3c89c9585b90",
+    "job_status": "succeeded"
+  },
+  "audit": {
+    "ok": true,
+    "events": 16,
+    "tip": "db11bc3b8108fcbeeea8b002846b4db61ae26563b806125862fdbae4916c101c",
+    "kid": "sagvd-audit-demo",
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAkVEpADf2NvvmgvgZabwdihQYpE9HPy5hXxJgbulcdIQ=\n-----END PUBLIC KEY-----\n"
+  },
+  "timing": {
+    "deploy_started_at": "2026-12-23T13:38:44Z",
+    "guest_boot_at": "2026-12-23T13:40:33Z",
+    "guest_finished_at": "2026-12-23T13:42:21Z",
+    "button_to_record_s": 217.5,
+    "boot_to_verdict_s": 106.6,
+    "guest_elapsed_s": 107.9,
+    "provision_s": 0.3,
+    "job_s": 5.3,
+    "sagvd_ready_after": "1s",
+    "session_opened_after": "0s"
+  },
+  "guest_blob": {
+    "stamp": "20261223T133844Z",
+    "b64_sha256": "89761b7c6a91dcd516da12133b1ddcffc5df1f9cf0f478527ec939beebbfcd88",
+    "tgz_sha256": "6cf68ae3eee984efae1bd2f2205c3dd753eec065f60fda37d308f6ccae5cdb62",
+    "tgz_bytes": 20434,
+    "unpacked_hashes_ok": true
+  },
+  "run": {
+    "repository": "vault-genome/proof-clock",
+    "id": "51345919319",
+    "attempt": "1",
+    "url": "https://github.com/vault-genome/proof-clock/actions/runs/51345919319",
+    "event": "schedule",
+    "runner_image": "ubuntu24",
+    "runner_image_version": "20261129.29.1",
+    "started_at": "2026-12-23T13:38:32Z",
+    "finished_at": "2026-12-23T13:42:30Z",
+    "core_commit": "bb9d0a14e10ddf83272fa5cdca22599d79d8ad96",
+    "deploy_rc": 0,
+    "tools": {
+      "cosign": "v2.6.5",
+      "slsa-verifier": "2.7.1",
+      "gcloud": "Google Cloud SDK 594.0.1"
+    }
+  },
+  "files": {
+    "guest.tgz": "6cf68ae3eee984efae1bd2f2205c3dd753eec065f60fda37d308f6ccae5cdb62",
+    "deploy.txt": "90f7486806e884a61d17755ac88096b7668febac9ef7a4e20e314f03a8ac5e82",
+    "deployment.txt": "4a8263bdbdd2c6697d0557107f539b1743f86293c26ddadb8eb508bed062faf9",
+    "guest/audit-verify.json": "8ef7e7fe32a3df7b6069f1313e6a4a5d25561a161d223cec39140b8aa3b7bbd0",
+    "guest/tsm.txt": "d11fd1937e955edee950eea20b82521241c4be76c0ddf7c5d097f3de6a88c4c7",
+    "guest/finetune.json": "182b072509f3b5405afacfa90b5cdfeb1688ba6f056f50b21d38ba242fda67be",
+    "guest/runtime.txt": "18c969ee57148af326f1b1876df6350ddcc5e6a79b58df8ac3374da60cc2f47e",
+    "guest/audit-events.jsonl": "e32965371620e425627228cbd1f60ca7997b0f53478792f9245a0ca8f0c268ba",
+    "guest/kernel.txt": "f6bff80fd0b5758c3a9bf34ad316f22e36a7ef949c169e64432b423e3c2d1cf0",
+    "guest/provision.json": "1df443716d0efc5ea0c0f2bcedc6838b643a0a78a0395f51f3de1cd6b9e8f7e4",
+    "guest/inputs.sha256": "3fb109c0594f1ea71940b2c806eeff4f573c4d9dd0c863a2d33acb7eaeb45f9a",
+    "guest/sealed-files.txt": "a647b7df9d257b5eb7ea0ffb61c10b14cbf3131b421926ed2b7a91042bb35b62",
+    "guest/versions.txt": "6a541e246e15eee52f20cd13d2f8c3da823d77061d50dff06098a8822478d3e1",
+    "guest/checksums-check.txt": "e78ce6de7477776053f08991397adbbbe16b91c6e85be4109b493366e5cc8632",
+    "guest/chip.txt": "989a05e75734fcec4a3683cfeeee0aa9113ab1ece5bca5491a0b9dea75774037",
+    "guest/timeline.txt": "7f070ec532c5f51a04d467c062da7e04c2fb1f6f3e8c77d783957edb77838d1c",
+    "guest/sha256sums.txt": "1f5230d80ad48a232882f391144d7772e464d31736be8540f52d4cb554d1d812",
+    "guest/seal.json": "84f2eef37d551052388866a352c296eaa40b604598e774fa5a7aeb8315571fe3",
+    "guest/job-submit.json": "1f020f0df244ccb37f86e313e06c877dfcedfc92639a3f00a082928cd52bec67",
+    "guest/steps.txt": "dfa9d79a39b63b6d0af33bc269532a990c68026e6b06f92ca128067db62f1815",
+    "guest/sagvd-identity.json": "7b1fcb33fc7c41855672f49f512e709e1d7ab71f16250f16b19ad6df961d585c",
+    "guest/metadata.txt": "f4f4b366ce58d5b4b14581e8eae85841b59a9c7e2618f4fe1b98188fa29c328b",
+    "guest/audit-public-key.pem": "014e26cc5f537b0db8131890e4bca51f68f8255d47413990679f99e6601924b5",
+    "guest/job.json": "48a28caaee2d0b396a2404f859ad26cb33f5ee01483923a0f2277cd8cc5b0211",
+    "guest/status.txt": "4651cab14b6084619c6762af8d34df3a4a645e70be8c790c73d4c93efd2fcf79",
+    "guest/acp-compute-identity.json": "d72067d4caed7f2e0607e12b5faffd577f371ff9f85be1685d4cd9f96e7301b3",
+    "verify/checksums.txt": "e78ce6de7477776053f08991397adbbbe16b91c6e85be4109b493366e5cc8632",
+    "verify/tools.txt": "ca6d712d160b892347d803b1038774746995ed211ab1a03c214e7cc644882cbf",
+    "verify/tag.txt": "80c1f7ac671d2bce3487aa57719b861977055d2d5d4f5fd9ce057e74978612aa",
+    "verify/cosign.txt": "80a53f76c7ed6969dade3b6ee47cdb753162db7c00be625448999d08bae77ed8",
+    "verify/slsa.txt": "8404f6653cc49aff79c308bc7569e845ef4ebc77f244b6953dd2696307fd42a6",
+    "verify/assets.sha256": "df344b09b1ee38293173014765fab11f88ce87d96aefc8cca366ff76301fa0d3"
+  },
+  "headline": "2026-12-23 sev-snp: proven v0.15.0 on AMD Milan, EXACT 6/6, 217 s"
+}
