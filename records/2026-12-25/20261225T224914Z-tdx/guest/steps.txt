@@ -1,0 +1,39 @@
+platform=tdx sealer=auto settled_boot=1
+== packages
+== configfs-tsm: the hardware's reports
+== the release v0.15.0 from GitHub, held to the signed checksums list
+checksums_ok=5 of 5 downloaded files on the signed list
+== the worker runtime from the hash-pinned locks
+== a base model for the first genome: the tiny one the reference deployment gates
+== installed; rebooting once so the key files are sealed on a settled boot (the vTPM's PCRs)
+settled boot: 3 boots on record
+pcrphase=inactive
+absent
+== acpctl provision: keys, configurations, identities and pins, the key files sealed to this host
+provision exit=0
+provider=auto peer=gcp-tdx sealer=auto
+vault_measurement=fcfee587821f9168d5bc8055a93a8f6d2f0495efabd2f8d0c543139bdbeeab9e13e6b97e24b016e29aae2901d393ab73
+worker_measurement=fcfee587821f9168d5bc8055a93a8f6d2f0495efabd2f8d0c543139bdbeeab9e13e6b97e24b016e29aae2901d393ab73
+vault_sealer=tpm2 worker_sealer=tpm2
+sealed_sagvd=keys.authority_signing.seed_path,keys.session_sealing.material_path,keys.audit_signing.seed_path,vault.tls.server_key,http_api.bearer_token_file
+sealed_worker=keys.worker_signing.seed_path,keys.session_sealing.material_path,vault.tls.client_key
+amd_cert_chain=None
+audit_kid=sagvd-audit-demo authority_kid=sagvd-authority-demo
+== the first genome: a LoRA fine-tune by vg_genome, sealed by acpctl into the genome directory
+finetune exit=0
+seal exit=0
+key_id=genome-23a20ccdb827-g0-31b0a2fd0c11
+== the daemons as systemd services
+sagvd_ready_after=3s
+session_opened_after=1s
+== the gate job over the Return Path
+job_id=72b4934bc4434720976065e21c47389f
+job_status=succeeded
+job_wait=4s
+gate_level=EXACT door=pinned replay rung=0 fixtures=6 n_exact=6 max_abs_err=0 signer=sagvd-authority-demo
+== metrics; then the audit log verified under the operator's key with both services paused, and the hardware as the verifier read it
+audit verify exit=0
+restart_sagvd_ready_after=3s
+restart_session_opened_after=0s
+peer trust domain tdx mrtd=8fd75eca6224a7adfb22d3c65d41cd0e8ba0e5d9a67d97f084fafa9aa2c1eff61829137cfd58e7e3cdaa7602c58912c5 rtmr0=11e3a24fc7cf970c5b238a795db6dc5ff79b706575c0a6b717d39f56925dffc22c8be2eeff278f37e3a2e6f70381ff38 rtmr1=f27df7f04df2c162c56ea30b56f33877b0bd5c5be36696b2ad78de60e55acccf1d1f87177f831ce36ab4198088fed980 rtmr2=4713a81c9b66bdb4e15ff4e2524abbe20d4372982c32e4d920d582616f4ab891503ee8a375913e543dd80dd778ee1ef8 rtmr3=000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 measurement=fcfee587821f9168d5bc8055a93a8f6d2f0495efabd2f8d0c543139bdbeeab9e13e6b97e24b016e29aae2901d393ab73 fmspc=00806f050000 pcs_documents=tdx-qe-identity.issuer-chain.pem,tdx-qe-identity.json,tdx-tcb-00806f050000.issuer-chain.pem,tdx-tcb-00806f050000.json
+elapsed_seconds=31.3
