@@ -1,0 +1,4 @@
+sagvd v0.15.0 (commit ec7093649209e4fec3f7f6d5a1ffce163ea03664) fips140=off module=latest enforced=false
+acp-compute v0.15.0 (commit ec7093649209e4fec3f7f6d5a1ffce163ea03664) fips140=off module=latest enforced=false
+acpctl v0.15.0 (commit ec7093649209e4fec3f7f6d5a1ffce163ea03664) fips140=off module=latest enforced=false
+acp-keygen v0.15.0 (commit ec7093649209e4fec3f7f6d5a1ffce163ea03664)
