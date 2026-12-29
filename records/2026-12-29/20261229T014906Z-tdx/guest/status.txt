@@ -1,0 +1,22 @@
+audit events:    16
+first event at:  2026-12-29T01:53:40Z
+last event at:   2026-12-29T01:53:44Z
+unique sessions: 1
+unique manifests:1
+kind histogram:
+  CANDIDATE_RECEIVED               1
+  DISCLOSURE_AUTHORIZED            5
+  MANIFEST_ISSUED                  1
+  RELEASE_DECIDED                  1
+  REQUEST_RECEIVED                 1
+  SESSION_ISSUED                   1
+  TRUST_EVALUATED                  1
+  VALIDATION_COMPLETED             1
+  VALIDATION_DIMENSION_EVALUATED   3
+  VALIDATION_STARTED               1
+most recent event:
+  event_id:    rp-flow-a28895f1-0000000000000006
+  kind:        RELEASE_DECIDED
+  occurred_at: 2026-12-29T01:53:44Z
+  session_id:  ses-a28895f1-0000000000000001
+  manifest_id: rjm-6a0fef290f44b9e8
