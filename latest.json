@@ -1,9 +1,9 @@
 {
   "schema": "vault-genome/proof-clock/v1",
-  "generated_at": "2026-12-29T04:37:31Z",
+  "generated_at": "2026-12-29T15:01:27Z",
   "last_proven": {
     "date": "2026-12-29",
-    "stamp": "20261229T043236Z",
+    "stamp": "20261229T145629Z",
     "platform": "sev-snp",
     "status": "proven",
     "reason": "",
@@ -27,14 +27,14 @@
     "gate": "EXACT",
     "fixtures": 6,
     "n_exact": 6,
-    "button_to_record_s": 220.0,
-    "proven_at": "2026-12-29T04:36:16Z",
-    "run_url": "https://github.com/vault-genome/proof-clock/actions/runs/52445164760",
-    "path": "records/2026-12-29/20261229T043236Z-sev-snp"
+    "button_to_record_s": 225.8,
+    "proven_at": "2026-12-29T15:00:14Z",
+    "run_url": "https://github.com/vault-genome/proof-clock/actions/runs/52546419916",
+    "path": "records/2026-12-29/20261229T145629Z-sev-snp"
   },
   "last_run": {
     "date": "2026-12-29",
-    "stamp": "20261229T043236Z",
+    "stamp": "20261229T145629Z",
     "platform": "sev-snp",
     "status": "proven",
     "reason": "",
@@ -58,16 +58,16 @@
     "gate": "EXACT",
     "fixtures": 6,
     "n_exact": 6,
-    "button_to_record_s": 220.0,
-    "proven_at": "2026-12-29T04:36:16Z",
-    "run_url": "https://github.com/vault-genome/proof-clock/actions/runs/52445164760",
-    "path": "records/2026-12-29/20261229T043236Z-sev-snp"
+    "button_to_record_s": 225.8,
+    "proven_at": "2026-12-29T15:00:14Z",
+    "run_url": "https://github.com/vault-genome/proof-clock/actions/runs/52546419916",
+    "path": "records/2026-12-29/20261229T145629Z-sev-snp"
   },
   "streak_days": 48,
   "days_proven": 61,
   "runs": {
-    "total": 125,
-    "proven": 122,
+    "total": 127,
+    "proven": 124,
     "not-exact": 0,
     "refused": 0,
     "no-capacity": 0,
@@ -75,9 +75,9 @@
   },
   "by_platform": {
     "sev-snp": {
-      "runs": 63,
-      "proven": 60,
-      "last_proven_at": "2026-12-29T04:36:16Z",
+      "runs": 64,
+      "proven": 61,
+      "last_proven_at": "2026-12-29T15:00:14Z",
       "chips_seen": 14,
       "measurements_seen": 3,
       "firmware_seen": [
@@ -91,16 +91,17 @@
       ]
     },
     "tdx": {
-      "runs": 62,
-      "proven": 62,
-      "last_proven_at": "2026-12-29T01:53:48Z",
+      "runs": 63,
+      "proven": 63,
+      "last_proven_at": "2026-12-29T04:04:05Z",
       "chips_seen": 0,
       "measurements_seen": 9,
       "firmware_seen": [],
       "releases_proven": [
         "v0.13.0",
         "v0.14.0",
-        "v0.15.0"
+        "v0.15.0",
+        "v0.16.0"
       ]
     }
   },
@@ -114,6 +115,6 @@
     "schemaVersion": 1,
     "label": "proof clock",
     "color": "brightgreen",
-    "message": "proven 2026-12-29 04:36Z on AMD Milan, 220 s"
+    "message": "proven 2026-12-29 15:00Z on AMD Milan, 225 s"
   }
 }

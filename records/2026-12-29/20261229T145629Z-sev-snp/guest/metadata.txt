@@ -1,0 +1,7 @@
+instance=clock-20261229145618
+zone=us-central1-c
+machine=n2d-standard-4
+platform=sev-snp
+release=v0.16.0
+sealer=auto
+captured=20261229T145629Z
