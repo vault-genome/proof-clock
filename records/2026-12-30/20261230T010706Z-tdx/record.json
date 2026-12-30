@@ -1,0 +1,157 @@
+{
+  "schema": "vault-genome/proof-clock-record/v1",
+  "date": "2026-12-30",
+  "stamp": "20261230T010706Z",
+  "platform": "tdx",
+  "status": "proven",
+  "reason": "",
+  "proven_at": "2026-12-30T01:11:35Z",
+  "release": {
+    "tag": "v0.17.0",
+    "commit": "bb4d4e7ab0d6f7c01cd53c8481cf0d089ed20295",
+    "checksums_list_sha256": "500429f8ee5ee3a9f76e9656a7914b8cb9946dab4d67d3cf3b5eef5b540be56a",
+    "cosign": "Verified OK",
+    "checksums_ok": 5,
+    "slsa_passed": 5,
+    "tag_signature": "Good \"git\" signature for 164888036+Nikolaichuk7@users.noreply.github.com with ED25519 key SHA256:8semTUTf1WWEk/WrIjvAA09PltKOJpiH5hjo1Gmb670",
+    "guest_checksums_ok": "5"
+  },
+  "cloud": {
+    "provider": "gcp",
+    "zone": "us-central1-c",
+    "region": "us-central1",
+    "machine": "c3-standard-4",
+    "instance": "clock-20261230010655"
+  },
+  "chip": {
+    "vendor": "Intel",
+    "product": "TDX",
+    "mrtd_hex": "8fd75eca6224a7adfb22d3c65d41cd0e8ba0e5d9a67d97f084fafa9aa2c1eff61829137cfd58e7e3cdaa7602c58912c5",
+    "rtmr_hex": [
+      "11e3a24fc7cf970c5b238a795db6dc5ff79b706575c0a6b717d39f56925dffc22c8be2eeff278f37e3a2e6f70381ff38",
+      "f27df7f04df2c162c56ea30b56f33877b0bd5c5be36696b2ad78de60e55acccf1d1f87177f831ce36ab4198088fed980",
+      "4713a81c9b66bdb4e15ff4e2524abbe20d4372982c32e4d920d582616f4ab891503ee8a375913e543dd80dd778ee1ef8",
+      "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "fmspc": "00806f050000",
+    "pcs_documents": [
+      "tdx-qe-identity.issuer-chain.pem",
+      "tdx-qe-identity.json",
+      "tdx-tcb-00806f050000.issuer-chain.pem",
+      "tdx-tcb-00806f050000.json"
+    ]
+  },
+  "measurement": "fcfee587821f9168d5bc8055a93a8f6d2f0495efabd2f8d0c543139bdbeeab9e13e6b97e24b016e29aae2901d393ab73",
+  "measurements_equal": true,
+  "sealer": {
+    "vault": "tpm2",
+    "worker": "tpm2",
+    "requested": "auto"
+  },
+  "sealed_files": {
+    "acp-compute": 3,
+    "sagvd": 5
+  },
+  "settled_boot": true,
+  "gate": {
+    "level": "EXACT",
+    "door": "pinned replay",
+    "rung": 0,
+    "kind": "pinned-replay",
+    "fixtures": 6,
+    "n_exact": 6,
+    "n_equivalent": 0,
+    "n_mismatch": 0,
+    "max_abs_err": 0,
+    "fixtures_hash": "3bf5b0be62b14a466f39cb10ccdb861dce20195ce885af0d216a07646bdcfac1",
+    "genome_id": "genome-0082ab53ba79-g0-988483cd74ae",
+    "signer_key_id": "sagvd-authority-demo",
+    "signer_pub": "Rw74mkaIC7K0wWtvXMo91x7SnUgjh9U0sjAoIfmZRPI=",
+    "signature": "fovcIG2INfGaC2IYFuO0JnZO7Y8I8bs+eSn6NB/8Dw5EIfqKzwzye6ISROpo3LXz+qFUXkQTmOSBvGSOEkhYDQ==",
+    "job_id": "04e8c557a8c048e44d1365408daa2db3",
+    "job_status": "succeeded"
+  },
+  "audit": {
+    "ok": true,
+    "events": 16,
+    "tip": "8f432e90cf703cc309c55b0f3381063708c99897616b29d492dd2437864c07cc",
+    "kid": "sagvd-audit-demo",
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAXmNLYOyySA+Mm0mwDd7OlKkaeb4cGSk4PSgHD5Vg27Y=\n-----END PUBLIC KEY-----\n"
+  },
+  "timing": {
+    "deploy_started_at": "2026-12-30T01:07:06Z",
+    "guest_boot_at": "2026-12-30T01:08:04Z",
+    "guest_finished_at": "2026-12-30T01:11:35Z",
+    "button_to_record_s": 269.5,
+    "boot_to_verdict_s": 207.3,
+    "guest_elapsed_s": 31.6,
+    "provision_s": 8.1,
+    "job_s": 5.2,
+    "sagvd_ready_after": "3s",
+    "session_opened_after": "1s"
+  },
+  "guest_blob": {
+    "stamp": "20261230T010706Z",
+    "b64_sha256": "c32ccb776e8afcb59598835732eddc32209ee74ba6f669a5bf366f97dacd6ae5",
+    "tgz_sha256": "bee2fa37cb9d1c0a1937b379f3b138c032f6656458b670c3820f871c337ee40b",
+    "tgz_bytes": 65675,
+    "unpacked_hashes_ok": true
+  },
+  "run": {
+    "repository": "vault-genome/proof-clock",
+    "id": "52650887600",
+    "attempt": "1",
+    "url": "https://github.com/vault-genome/proof-clock/actions/runs/52650887600",
+    "event": "workflow_dispatch",
+    "runner_image": "ubuntu24",
+    "runner_image_version": "20261129.29.1",
+    "started_at": "2026-12-30T01:06:55Z",
+    "finished_at": "2026-12-30T01:11:52Z",
+    "core_commit": "bb4d4e7ab0d6f7c01cd53c8481cf0d089ed20295",
+    "deploy_rc": 0,
+    "tools": {
+      "cosign": "v2.6.5",
+      "slsa-verifier": "2.7.1",
+      "gcloud": "Google Cloud SDK 594.0.1"
+    }
+  },
+  "files": {
+    "deployment.txt": "1bbd277cd71751bf2319fdaf9cdf9af86bc723be248132e5822a7764975c9bf4",
+    "deploy.txt": "6bb9e9d57c90ef4c17d5a4440ee0772db27d739b60b62e1adcb7edb8bd0ba892",
+    "guest.tgz": "bee2fa37cb9d1c0a1937b379f3b138c032f6656458b670c3820f871c337ee40b",
+    "verify/tools.txt": "f9a35c2ee44d426c50b5c7c8c1650dbe1d62bc9e44116b81fe33548714907e30",
+    "verify/tag.txt": "80c1f7ac671d2bce3487aa57719b861977055d2d5d4f5fd9ce057e74978612aa",
+    "verify/cosign.txt": "80a53f76c7ed6969dade3b6ee47cdb753162db7c00be625448999d08bae77ed8",
+    "verify/assets.sha256": "9e90534a3387a8b54059dfa2426a6b8134c1acc0335bd4d7df740a8a74d8480c",
+    "verify/checksums.txt": "067f63d2a530a0662a01eb5c0220aafe00d57709d16f2ff9e3a2f9749c31d032",
+    "verify/slsa.txt": "6d6be774fe8b9c9cf40b1d3e9a11e40074233499612fdbb0b9e26daec33b44ec",
+    "guest/seal.json": "df193038b237908c491f2a6aaaed7e85a64b88b0d99e4fcc5de2f788697baf52",
+    "guest/pcs-tdx-qe-identity.issuer-chain.pem": "c550544e4442d9be583a5eddd48df8ba0149ddeef40efd3737ebe0f885dc3711",
+    "guest/provision.json": "c5899466fdfc74946883508a89545971fe04c476d0d7349ca7afc3343e01d3b4",
+    "guest/pcs-tdx-qe-identity.json": "7ac04de7b9e2890f5d72aea7ff28f127978664d06532104b2ebf00af35379f19",
+    "guest/status.txt": "cd7fd4fbff3ead3167d28f8b70f8e7b121b691d346b2fed0bf998d57739eba92",
+    "guest/metadata.txt": "c9725251ae49a54396bdf2d911708c785910b85467a314ecc0e32d9d3f9efb88",
+    "guest/sagvd-identity.json": "2c4e0a8a9000d010e2177b17b9c0e0ce6248fd6073d75dd61375806fc8e95a0b",
+    "guest/kernel.txt": "e69ce53a8651acde1f961d85629bc85af42e6bc75c44bc6a0ff319e4eaa24b83",
+    "guest/job-submit.json": "a9210cbdd570a8d64fefe73c62a59e62be93c7579499eeb00ff0e6f5797e598f",
+    "guest/audit-public-key.pem": "ab2ee3f4e14fffeb62933221497a01e2828ff3d8f19243304271df495999ce73",
+    "guest/audit-events.jsonl": "b559dd1094a848159cef872649d37d3d84524ce809fd57df6549b1348c969b89",
+    "guest/sha256sums.txt": "1c1b220a9c0448b78fc148cd301c52cd1eaa58e711a5072bc2260b4b6b67d7d3",
+    "guest/tsm.txt": "39fe3bf38ab970018a8d312082c5002a88084d48ea3f136c61b4315a405a02d2",
+    "guest/timeline.txt": "7cdb2f6acdbd662ffb8f871c30e66dc997f58708f99632726d3b77bad6bf4d20",
+    "guest/acp-compute-identity.json": "eb9e1b6f1e59abf19c01e75910068a995d101ffde1ace8dfa532ad9e9e1f6d46",
+    "guest/versions.txt": "f62a201ae832cd840ed228086bad5d1725101474646c29d0e20ef3bb627ec8d8",
+    "guest/checksums-check.txt": "067f63d2a530a0662a01eb5c0220aafe00d57709d16f2ff9e3a2f9749c31d032",
+    "guest/pcs-tdx-tcb-00806f050000.json": "e858848b367f7bb4a4bb38345ad8fb9277f66f39a4daa8f96b08fcf405872dc1",
+    "guest/finetune.json": "d91997eda0e63e5ec25b1fbd36816e225287836354ce3d5f76a0190fb733783d",
+    "guest/audit-verify.json": "407bd9357d0c7a2f36f645a4b4ad2c0dc1e73c19cc523dcf8b9856268af7416b",
+    "guest/inputs.sha256": "a8c73ef2bc7cc485ad0b6a5f1873672739a4462077a2ec587df428ce9458867b",
+    "guest/job.json": "f53b33f727647bfe57f59c5388fa80a9aa5967a3913dac5509d1cf233ea19e79",
+    "guest/chip.txt": "271bafe935fda4f77ae6d3b7f9912d58c85b3c07b79ec832344b2709b48168c8",
+    "guest/steps.txt": "743bd9ff437846a07085d2d52df90286b79fe30bc05f03029f4fceeecc55a121",
+    "guest/runtime.txt": "18c969ee57148af326f1b1876df6350ddcc5e6a79b58df8ac3374da60cc2f47e",
+    "guest/sealed-files.txt": "b83e54113443c72181807a218f5a3a3f40c4777d89ac10b71488d35a196dfe4d",
+    "guest/pcs-tdx-tcb-00806f050000.issuer-chain.pem": "c550544e4442d9be583a5eddd48df8ba0149ddeef40efd3737ebe0f885dc3711"
+  },
+  "headline": "2026-12-30 tdx: proven v0.17.0 on Intel TDX (FMSPC 00806f050000), EXACT 6/6, 269 s"
+}
