@@ -1,0 +1,26 @@
+{
+  "signing_kid": "acp-compute-worker-demo",
+  "signing_public_key_hex": "09ab845c0205cfc331b497ba91f18bc2eb001b2de12f038bbb1f4ef021cc83f4",
+  "signing_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEACauEXAIFz8MxtJe6kfGLwusAGy3hLwOLux9O8CHMg/Q=\n-----END PUBLIC KEY-----\n",
+  "signing_signature_suite": "ed25519",
+  "tee_provider": "gcp-sev-snp",
+  "tee_measurement_hex": "513edd0308ca03ebda65a3647a2e17443c80a1b9b63c21c0fca65b33eb1a0a59be715afba7f3320252ae5260d0a1fe23",
+  "sealer": "sev-snp-derived-key",
+  "fips140": {
+    "enabled": false,
+    "enforced": false,
+    "version": "latest"
+  },
+  "sev_snp_policy": {
+    "bulletins_read_on": "2026-12-25",
+    "floors": {
+      "Bergamo/Siena": "snp 0x1e microcode 0x1f, mitigation vector bits 0x3fb, alias check, ECC",
+      "Genoa": "snp 0x1e microcode 0x5b, mitigation vector bits 0x3fb, alias check, ECC",
+      "Genoa-X": "snp 0x1e microcode 0x5b, mitigation vector bits 0x3fb, alias check, ECC",
+      "Milan": "bootloader 0x3 snp 0x1f microcode 0xe1, mitigation vector bits 0xfea, alias check, ECC",
+      "Milan-X": "bootloader 0x3 snp 0x1f microcode 0x4e, mitigation vector bits 0xfea, alias check, ECC",
+      "Turin": "snp 0x8 microcode 0x76, mitigation vector bits 0x7fff, ECC",
+      "Turin Dense": "snp 0x8 microcode 0x67, mitigation vector bits 0x7fff, ECC"
+    }
+  }
+}
