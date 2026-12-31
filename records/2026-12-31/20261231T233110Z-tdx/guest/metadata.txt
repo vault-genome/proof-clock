@@ -1,0 +1,7 @@
+instance=clock-20261231233102
+zone=us-central1-c
+machine=c3-standard-4
+platform=tdx
+release=v0.17.1
+sealer=auto
+captured=20261231T233110Z
