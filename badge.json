@@ -2,5 +2,5 @@
   "schemaVersion": 1,
   "label": "proof clock",
   "color": "brightgreen",
-  "message": "proven 2027-01-01 23:37Z on Intel TDX, 270 s"
+  "message": "proven 2027-01-02 13:37Z on AMD Milan, 223 s"
 }

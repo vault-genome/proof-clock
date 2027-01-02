@@ -1,0 +1,5 @@
+sagvd: OK
+acp-compute: OK
+acpctl: OK
+acp-keygen: OK
+genome-worker-v0.17.1.tar.gz: OK
